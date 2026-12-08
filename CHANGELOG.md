@@ -1,5 +1,9 @@
 # What's new in Clink
 
+## v0.1.2 — 2026-12-08
+
+- Maintenance release: no changes you'll notice.
+
 ## v0.1.1 — 2026-12-08
 
 - New: Clink in the menu bar. One click opens a quick calculator: pick a generation and how many, or type a number of credits, and see the price in your currency and the plan's. Add it to the Calculator or open Clink from there.
