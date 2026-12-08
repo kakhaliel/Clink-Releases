@@ -40,6 +40,9 @@ List what you make on each platform: images, videos, upscales, audio, or your ow
 ### Calculator
 Plan a job before you start it: pick generations from any platform, say how many, and see the total in your currency and in each plan's currency, plus how much of the month's credits it uses. Custom lines take any name and credit count. Copy the result as text with one click.
 
+### In the menu bar
+A quick calculator one click away, even with the window closed: pick a generation and how many, or type a number of credits, and see what it costs. Add it to the Calculator with one click.
+
 ### Invoices
 Turn a calculation into a clean A4 PDF invoice: number, client, project, your logo, what to show (credits, tries, plan currencies) and your payment methods. Paper or dark style.
 
@@ -52,7 +55,7 @@ Pixel style by default, or Classic macOS icons and fonts. Pick your accent color
 
 1. Open `Clink.dmg` and drag **Clink** into **Applications**.
 2. Open Clink. The first time, macOS says it can't check the app: click **Done**, then go to **System Settings → Privacy & Security** and click **Open Anyway**. (Clink is signed ad-hoc, without an Apple Developer ID.)
-3. Clink opens in its own window, on the Calculator. Settings are in **Clink → Settings…** (⌘,).
+3. Clink opens in its own window, on the Calculator, and puts its two coins in the menu bar. Settings are in **Clink → Settings…** (⌘,).
 
 ## Permissions
 

@@ -1,5 +1,11 @@
 # What's new in Clink
 
+## v0.1.1 — 2026-12-08
+
+- New: Clink in the menu bar. One click opens a quick calculator: pick a generation and how many, or type a number of credits, and see the price in your currency and the plan's. Add it to the Calculator or open Clink from there.
+- New: Settings → General → Show in menu bar. With it on, closing the window keeps Clink in the menu bar without a Dock icon.
+- Improved: pixel icons in the sidebar.
+
 ## v0.1.0 — 2026-12-08
 
 First release.
